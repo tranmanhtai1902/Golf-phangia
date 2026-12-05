@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GOLF PHAN GIA</title>
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icon-512.png">
+<meta name="apple-mobile-web-app-title" content="GOLF PHAN GIA">
+<style>body{font-family:-apple-system,sans-serif;background:#123f27;color:#fff;display:flex;min-height:100vh;align-items:center;justify-content:center;text-align:center;margin:0}a{color:#9fe0b4}</style>
+</head>
+<body>
+<div><img src="apple-touch-icon.png" width="96" height="96" style="border-radius:22px" alt=""><h2>GOLF PHAN GIA</h2><p id="m">Đang mở ứng dụng...</p></div>
+<script>
+// >>> DÁN LINK APP (đường dẫn Web app kết thúc bằng /exec) VÀO GIỮA HAI DẤU NHÁY BÊN DƯỚI <<<
+var APP_URL = 'https://script.google.com/macros/s/AKfycbwhoWpfhJzu5LdoJEpWjN_YP_H57GDQGX-aO-H6sSzewqs48LtYfMzne-Cj2GJpKzZtkA/exec';
+if (/^https:\/\/script\.google\.com\//.test(APP_URL)) { location.replace(APP_URL); }
+else { document.getElementById('m').innerHTML = 'Chưa cấu hình link app. Mở file index.html và dán link vào biến APP_URL.'; }
+</script>
+</body>
+</html>
